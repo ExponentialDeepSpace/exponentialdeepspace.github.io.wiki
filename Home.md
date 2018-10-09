@@ -4,7 +4,7 @@ Welcome to the exponentialdeepspace.github.io wiki!
 
 I'm glad you are here. I plan to talk about the Exponential Deep Space Industries.
 
-[![diagram of the proposed exponential deep space industries](/assets/imgs/eds-diagram.png)](tech-tree.md)
+[![diagram of the proposed exponential deep space industries](http://exponentialdeepspace.org/#/tech-tree)](tech-tree.md)
 
 <center>非正式的说，就是个深空自动化造太阳灶炼钢的</center>
 
